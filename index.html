@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task / Project Manager</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <header class="app-header">
+  <h1><i class="fas fa-tasks"></i> Task / Project Manager</h1>
+</header>
+
+  <div class="container">
+    
+    <div class="controls">
+      <button id="toggle-dark-mode"><i class="fas fa-moon"></i> Toggle Dark Mode</button>
+      <button id="clear-completed"><i class="fas fa-broom"></i> Clear Completed</button>
+    </div>
+    <div class="input-row">
+      <input type="text" id="task-input" placeholder="Enter a new task...">
+      <select id="priority-select">
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+      </select>
+      <input type="text" id="category-input" placeholder="Category / Tag">
+      <input type="date" id="due-date">
+      <button id="add-task">Add Task</button>
+    </div>
+    <div class="filters">
+      <button data-filter="all">All</button>
+      <button data-filter="active" class="active">Active</button>
+      <button data-filter="done">Done</button>
+    </div>
+    <div id="task-list"></div>
+  </div>
+<footer class="app-footer">
+  <p>
+    Made by <strong>Abdul Raffay</strong> |
+    <a href="https://github.com/abdulraffay04" target="_blank">
+      <i class="fab fa-github"></i> GitHub
+    </a> •
+    <a href="https://www.linkedin.com/in/abdul-raffay-b1b1a62aa/" target="_blank">
+      <i class="fab fa-linkedin"></i> LinkedIn
+    </a>
+  </p>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
